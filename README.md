@@ -61,7 +61,7 @@
 ###
 
 ![snake gif](https://raw.githubusercontent.com/benjaminjalani/benjaminjalani/main/snek.svg)
-  ###
+  
 <!--
 <div data-importer="socials" align="center">
   <a href="https://in.linkedin.com/in/benjamin-j-8282b42a3" target="_blank">
@@ -87,10 +87,3 @@
 
 
 
-![snake gif](https://raw.githubusercontent.com/abin-karukappallil/abin-karukappallil/main/snek.svg)
-<div align="center">
-
-<br/>  
-<img src="https://komarev.com/ghpvc/?username=abin-karukappallil&&style=flat-square" align="center" />
-</div> 
-<br/> 
