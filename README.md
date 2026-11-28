@@ -18,7 +18,7 @@
 
 
 ###
-<h2 align="left">Languages and Tools</h2><br>
+<h3 align="left">Languages and Tools</h3><br>
 <div data-importer="techs" align="center"><br>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="c logo"  />
   <img width="12" />
@@ -33,7 +33,7 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="40" alt="django logo"  />
-  <img width="12" /><br><br>
+  <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" alt="php logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gcc/gcc-original.svg" height="40" alt="gcc logo"  />
@@ -58,7 +58,7 @@
 ![GitHub Stats](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=benjaminjalani&layout=compact&theme=github_dark)
    </div>
    </div>
-###
+
 
 ![snake gif](https://raw.githubusercontent.com/benjaminjalani/benjaminjalani/main/snek.svg)
   
