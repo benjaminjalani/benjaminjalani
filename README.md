@@ -14,9 +14,12 @@
   <img data-importer="profile-views" src="https://count.getloli.com/@:maurodesouza?theme=gelbooru&padding=5&offset=05&scale=1&align=top&pixelated=1&darkmode=auto"  />
 </div>
 -->
+
+
+
 ###
-<h2 align="left">Languages and Tools</h2>
-<div data-importer="techs" align="center">
+<h2 align="left">Languages and Tools</h2><br>
+<div data-importer="techs" align="center"><br>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="c logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"  />
@@ -30,7 +33,7 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="40" alt="django logo"  />
-  <img width="12" /><br>
+  <img width="12" /><br><br>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" alt="php logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gcc/gcc-original.svg" height="40" alt="gcc logo"  />
@@ -46,11 +49,20 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pycharm/pycharm-original.svg" height="40" alt="pycharm logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
-</div>
-
+</div><br>
+<div align="center">
+  <div style="display: flex;">
+    
+![GitHub Stats](https://github-readme-stats-fast.vercel.app/api?username=benjaminjalani&show_icons=true&theme=github_dark)
+![GitHub Stats](https://github-readme-stats-fast.vercel.app/api/streak?username=benjaminjalani&theme=github_dark)
+![GitHub Stats](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=benjaminjalani&layout=compact&theme=github_dark)
+   </div>
+   </div>
 ###
+<div align="center">
 ![snake gif](https://raw.githubusercontent.com/benjaminjalani/benjaminjalani/main/snek.svg)
-###
+</div>
+  ###
 <!--
 <div data-importer="socials" align="center">
   <a href="https://in.linkedin.com/in/benjamin-j-8282b42a3" target="_blank">
@@ -72,3 +84,46 @@
 ###
 
 -->
+<img src="https://raw.githubusercontent.com/nicemondominic/nicemondominic/main/coding.gif" >       
+
+I'm Abin Thomas 👋                     
+
+
+**Quick learner | Hard Working | Optimistic**              
+
+<!---<a href="https://www.instagram.com/abin_karukappallil"> 
+
+  <img align="left" alt="Instagram" width="23px" src="https://cdn.discordapp.com/attachments/972957443753652246/1215656290546618450/icons8-instagram-48.png?ex=65fd8b25&is=65eb1625&hm=ed7a7e97c2e1b24159652b56beb456bdfda80af0c53bd80e638c01cdcc89d6d0&" />
+</a> --> 
+    
+<input></input>
+   
+![online](https://img.shields.io/discord/740994731705892874?label=Discord)
+
+## Profile Visits
+
+![Profile Visits](https://komarev.com/ghpvc/?username=abin-karukappallil&color=yellow)
+
+## My Stats
+
+
+<h2 align="left">Languages and Tools</h2>
+
+<p align="center">
+  <a href="https://abinthomas.dev">
+    <img src="https://skillicons.dev/icons?i=vscode,js,linux,html,css,eclipse,aws,azure,gcp,heroku,github,figma,firebase,nodejs,vite,ts,react,nextjs,mongodb,discordjs,c&perline=7" />
+  </a>
+</p>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"></a>
+
+
+
+
+![snake gif](https://raw.githubusercontent.com/abin-karukappallil/abin-karukappallil/main/snek.svg)
+<div align="center">
+
+<br/>  
+<img src="https://komarev.com/ghpvc/?username=abin-karukappallil&&style=flat-square" align="center" />
+</div> 
+<br/> 
