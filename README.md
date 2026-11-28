@@ -59,9 +59,8 @@
    </div>
    </div>
 ###
-<div align="center">
+
 ![snake gif](https://raw.githubusercontent.com/benjaminjalani/benjaminjalani/main/snek.svg)
-</div>
   ###
 <!--
 <div data-importer="socials" align="center">
